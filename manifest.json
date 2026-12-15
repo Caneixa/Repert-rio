@@ -1,0 +1,20 @@
+{
+  "name": "Repertório — Letras",
+  "short_name": "Repertório",
+  "description": "Letras de música com rolagem automática para tocar ao vivo.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#12141a",
+  "theme_color": "#12141a",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icone.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#12141a">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Repertório">
+  <title>Repertório</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icone.svg">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <!-- ========== TELA 1: LISTA DE MÚSICAS ========== -->
+  <section id="tela-lista" class="tela ativa">
+    <header class="cabecalho">
+      <h1>Repertório</h1>
+      <p id="contador" class="contador">18 músicas</p>
+    </header>
+
+    <div class="campo-busca">
+      <input id="busca" type="search" inputmode="search" autocomplete="off"
+             placeholder="Buscar música ou artista...">
+    </div>
+
+    <ul id="lista-musicas" class="lista"></ul>
+
+    <p id="lista-vazia" class="vazio escondido">Nenhuma música encontrada.</p>
+  </section>
+
+  <!-- ========== TELA 2: LETRA ========== -->
+  <section id="tela-letra" class="tela">
+    <header class="barra-topo">
+      <button id="btn-voltar" class="btn-icone" aria-label="Voltar para a lista">←</button>
+      <div class="titulos">
+        <h2 id="titulo-letra">Título</h2>
+        <p id="artista-letra">Artista</p>
+      </div>
+      <button id="btn-topo" class="btn-icone" aria-label="Ir para o começo">↑</button>
+    </header>
+
+    <div id="area-letra" class="area-letra">
+      <div id="texto-letra" class="texto-letra"></div>
+    </div>
+
+    <footer class="barra-controles">
+      <div class="grupo">
+        <button id="btn-fonte-menos" class="btn" aria-label="Diminuir letra">A−</button>
+        <span id="valor-fonte" class="valor">20</span>
+        <button id="btn-fonte-mais" class="btn" aria-label="Aumentar letra">A+</button>
+      </div>
+
+      <div class="grupo">
+        <button id="btn-rolar-menos" class="btn" aria-label="Rolar mais devagar">−</button>
+        <button id="btn-play" class="btn btn-principal" aria-label="Iniciar ou pausar rolagem">▶</button>
+        <button id="btn-rolar-mais" class="btn" aria-label="Rolar mais rápido">+</button>
+        <span id="valor-velocidade" class="valor">10</span>
+      </div>
+    </footer>
+  </section>
+
+  <script src="letras.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
