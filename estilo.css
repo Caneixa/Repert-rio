@@ -24,13 +24,13 @@ body {
 }
 
 /* ===== Telas ===== */
-/* height: 100dvh respeita a barra do navegador (Brave/Chrome) */
+/* 100dvh + bottom evita que a barra do navegador cubra os botoes */
 .tela {
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
-  height: 100vh;
+  bottom: 0;
   height: 100dvh;
   display: flex;
   flex-direction: column;
@@ -200,7 +200,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 6px;
-  padding: 8px 12px calc(env(safe-area-inset-bottom, 0px) + 44px);
+  padding: 8px 12px calc(env(safe-area-inset-bottom, 0px) + 80px);
   border-top: 1px solid var(--borda);
   background: var(--fundo2);
 }
