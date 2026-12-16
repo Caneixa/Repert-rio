@@ -24,9 +24,14 @@ body {
 }
 
 /* ===== Telas ===== */
+/* height: 100dvh respeita a barra do navegador (Brave/Chrome) */
 .tela {
   position: fixed;
-  inset: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100vh;
+  height: 100dvh;
   display: flex;
   flex-direction: column;
   background: var(--fundo);
@@ -190,11 +195,12 @@ body {
 }
 
 /* ===== Barra de controles ===== */
+/* espaço extra embaixo para a barra do navegador (Brave/Chrome) não cobrir os botões */
 .barra-controles {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  padding: 10px 12px calc(env(safe-area-inset-bottom, 0px) + 10px);
+  gap: 6px;
+  padding: 8px 12px calc(env(safe-area-inset-bottom, 0px) + 44px);
   border-top: 1px solid var(--borda);
   background: var(--fundo2);
 }
@@ -207,9 +213,9 @@ body {
 }
 
 .btn {
-  min-width: 54px;
-  height: 50px;
-  padding: 0 14px;
+  min-width: 52px;
+  height: 46px;
+  padding: 0 13px;
   border: 1px solid var(--borda);
   border-radius: 14px;
   background: #0e1117;
@@ -218,6 +224,7 @@ body {
   font-weight: 700;
   font-family: inherit;
   cursor: pointer;
+  touch-action: manipulation;
 }
 
 .btn:active { border-color: var(--destaque); }
